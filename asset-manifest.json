@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/mern-axios-project/static/css/main.37e95f8c.css",
+    "main.js": "/mern-axios-project/static/js/main.bd221310.js",
+    "index.html": "/mern-axios-project/index.html",
+    "main.37e95f8c.css.map": "/mern-axios-project/static/css/main.37e95f8c.css.map",
+    "main.bd221310.js.map": "/mern-axios-project/static/js/main.bd221310.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.37e95f8c.css",
+    "static/js/main.bd221310.js"
+  ]
+}
