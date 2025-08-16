@@ -1,0 +1,27 @@
+{
+  "name": "mern-tailwind-project",
+  "version": "1.0.0",
+  "description": "Full-stack MERN project with Tailwind CSS",
+  "private": true,
+  "scripts": {
+  
+    "backend": "cd backend && npm start",     
+    "backend:dev": "cd backend && npm run dev",  
+
+    
+    "frontend": "cd frontend && npm start",      
+    "frontend:dev": "cd frontend && npm start",  
+
+    
+    "dev": "concurrently \"npm run backend:dev\" \"npm run frontend:dev\"",
+
+    
+    "build": "cd frontend && npm run build"
+  },
+  "dependencies": {
+    "mongoose": "^8.17.1"
+  },
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}
